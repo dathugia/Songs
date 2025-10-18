@@ -3,96 +3,96 @@
         "id": 1,
         "name": "Little things",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 2,
         "name": "Take me to your heart",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 5
     },
     {
         "id": 3,
-        "name": "Take me to your heart",
+        "name": "Perfect",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 5
     },
     {
         "id": 4,
-        "name": "Take me to your heart",
+        "name": "Shape of You",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 5,
-        "name": "Take me to your heart",
+        "name": "Thinking Out Loud",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 5
     },
     {
         "id": 6,
-        "name": "Take me to your heart",
+        "name": "Photograph",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 7,
-        "name": "Take me to your heart",
+        "name": "Castle on the Hill",
         "image": "/images/song.png",
         "rating": 3
     },
     {
         "id": 8,
-        "name": "Take me to your heart",
+        "name": "Galway Girl",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 9,
-        "name": "Take me to your heart",
+        "name": "Happier",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 10,
-        "name": "Take me to your heart",
+        "name": "Bad Habits",
         "image": "/images/song.png",
         "rating": 3
     },
     {
         "id": 11,
-        "name": "Take me to your heart",
+        "name": "Shivers",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 12,
-        "name": "Take me to your heart",
+        "name": "Overpass Graffiti",
         "image": "/images/song.png",
         "rating": 3
     },
     {
         "id": 13,
-        "name": "Take me to your heart",
+        "name": "The Joker and the Queen",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     },
     {
         "id": 14,
-        "name": "Take me to your heart",
+        "name": "2step",
         "image": "/images/song.png",
         "rating": 3
     },
     {
         "id": 15,
-        "name": "Take me to your heart",
+        "name": "Visiting Hours",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 5
     },
     {
         "id": 16,
-        "name": "Take me to your heart",
+        "name": "Merry Christmas",
         "image": "/images/song.png",
-        "rating": 3
+        "rating": 4
     }
 ]

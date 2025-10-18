@@ -6,15 +6,14 @@ import Footer from './component/footer';
 
 function App() {
   return (
-    <div>
-      <Router>
+    <Router>
+      <div>
         <Header />
-        
-      </Router>
-      <PlaySound />
-      <SongList />
-      <Footer />
-    </div>
+        <PlaySound />
+        <SongList />
+        <Footer />
+      </div>
+    </Router>
   );
 }
 

@@ -6,10 +6,10 @@ import Navbar from "react-bootstrap/Navbar";
 
 function Header () {
     return (
-        <Navbar expand="lg" className='bg-light'>
+        <Navbar expand="lg" className='app-header'>
             <Container>
-                <Navbar.Brand>
-                    <img className='img-logo' src='/images/logo.png' />
+                <Navbar.Brand as={NavLink} to="/">
+                    <img className='img-logo' src='/images/logo.png' alt="Logo" />
                 </Navbar.Brand>
                 <Navbar.Toggle aria-controls="basic-navbar-nav" />
                 <Navbar.Collapse id="basic-navbar-nav">

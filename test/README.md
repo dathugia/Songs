@@ -1,3 +1,26 @@
+Project: MUSIC MINI APP
+
+Website nghe nhạc đơn giản bằng React
+
+Link GitHub:
+- `https://github.com/<your-username>/<your-repo>`
+
+Mô tả dự án:
+Trang web giúp người dùng nghe nhạc và duyệt danh sách bài hát. Nội dung chính gồm thanh điều hướng (`Header`), khu vực phát nhạc có lời bài hát (`PlaySound`), lưới bài hát đọc từ JSON (`SongList`/`Song`) và `Footer`.
+
+Công nghệ sử dụng:
+- ReactJS, React Router, React-Bootstrap, CSS
+- Dữ liệu JSON cục bộ và tài nguyên tĩnh từ thư mục `public`
+
+Quy mô nhóm: 1 thành viên (bài thực hành cá nhân)
+
+Nhiệm vụ chính:
+- Thiết kế giao diện theo wireframe: `Header`, khu vực phát nhạc, danh sách bài hát, `Footer`.
+- Xây dựng `PlaySound` phát file `public/mp3/song.mp3`, hiển thị tiêu đề và một đoạn lyrics.
+- Xây dựng `SongList` đọc dữ liệu từ `src/data/songs.json`, hiển thị dạng lưới thẻ (`Song`) kèm ảnh, tên và số sao.
+- Cấu hình điều hướng với `react-router-dom` qua `Header` (About Us, Music, Albums) và bọc `Router` trong `App` để mở rộng về sau.
+- Tối ưu responsive với lưới Bootstrap, căn chỉnh màu sắc/ khoảng cách, sẵn sàng tích hợp API sau này.
+
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
